@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849772543174",
+    "project_id": "quickr-ef79b",
+    "storage_bucket": "quickr-ef79b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849772543174:android:12d5cfe4aacf9afb3c2bc7",
+        "android_client_info": {
+          "package_name": "com.example.quickr_login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASCLoArtXQlC5Buap4cBo5L1JDvgDjoyY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
